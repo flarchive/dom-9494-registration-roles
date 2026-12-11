@@ -1,0 +1,24 @@
+{
+  "name": "nuovacaptur/registration-roles",
+  "description": "Allow users to select approved public groups during registration and in account settings for Flarum 2.",
+  "type": "flarum-extension",
+  "license": "MIT",
+  "require": {
+    "flarum/core": "~2.0.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "NuovaCaptur\\RegistrationRoles\\": "src/"
+    }
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "Registration Roles \u2013 NuovaCaptur",
+      "icon": {
+        "name": "fas fa-users",
+        "backgroundColor": "#ef6825",
+        "color": "#fff"
+      }
+    }
+  }
+}

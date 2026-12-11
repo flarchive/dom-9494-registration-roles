@@ -1,0 +1,17 @@
+nuovacaptur-registration-roles:
+  admin:
+    allowed: Erlaubte Rollen
+    help: Wähle nur öffentliche Gruppen ohne zusätzliche Berechtigungen.
+    multiple: Mehrere Rollen erlauben
+    required: Rollenauswahl bei der Registrierung verlangen
+  forum:
+    roles: Rollen
+    required: Auswahl erforderlich
+    optional: Auswahl optional
+    saved: Rollen gespeichert.
+    save: Rollen speichern
+  api:
+    invalid: Ungültige Auswahl.
+    forbidden: Rolle nicht erlaubt. Wende dich an einen Administrator.
+    single: Wähle nur eine Rolle.
+    required: Wähle mindestens eine Rolle.

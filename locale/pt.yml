@@ -1,0 +1,17 @@
+nuovacaptur-registration-roles:
+  admin:
+    allowed: Funções permitidas
+    help: Selecione apenas grupos públicos sem permissões adicionais.
+    multiple: Permitir várias funções
+    required: Exigir uma função durante o registo
+  forum:
+    roles: Funções
+    required: Seleção obrigatória
+    optional: Seleção opcional
+    saved: Funções guardadas.
+    save: Guardar funções
+  api:
+    invalid: Seleção inválida.
+    forbidden: Função não permitida. Contacte um administrador.
+    single: Selecione apenas uma função.
+    required: Selecione pelo menos uma função.
