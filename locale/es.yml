@@ -1,0 +1,17 @@
+nuovacaptur-registration-roles:
+  admin:
+    allowed: Roles permitidos
+    help: Selecciona solo grupos públicos sin permisos adicionales.
+    multiple: Permitir varios roles
+    required: Exigir un rol durante el registro
+  forum:
+    roles: Roles
+    required: Selección obligatoria
+    optional: Selección opcional
+    saved: Roles guardados.
+    save: Guardar roles
+  api:
+    invalid: Selección no válida.
+    forbidden: Rol no permitido. Contacta con un administrador.
+    single: Selecciona un solo rol.
+    required: Selecciona al menos un rol.
