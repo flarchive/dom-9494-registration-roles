@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of nuovacaptur/registration-roles.** Not for installation: use [Packagist](https://packagist.org/packages/nuovacaptur/registration-roles) or the [upstream repository](https://github.com/Dom-9494/registration-roles).
 
-**0** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/dom-9494-registration-roles/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0.2`
+**2** versions archived · Latest: [`v1.0.1`](https://github.com/flarchive/dom-9494-registration-roles/tree/archive/v1.0.1) · License: `MIT` · Flarum: `^2.0.2`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v1.0.0` | 2026-12-11 | `~2.0.2` | [Browse](https://github.com/flarchive/dom-9494-registration-roles/tree/archive/v1.0.0) |
+| `v1.0.1` | 2026-12-12 | `^2.0.2` | [Browse](https://github.com/flarchive/dom-9494-registration-roles/tree/archive/v1.0.1) |
 
 Catalog entry: [packages/dom-9494-registration-roles.json](https://github.com/flarchive/archive-index/blob/main/packages/dom-9494-registration-roles.json)
 
